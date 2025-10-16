@@ -1,0 +1,61 @@
+programa
+{
+	
+	funcao inicio()
+	{
+		// Declaração das variáveis
+		inteiro vetor[10], i, soma
+		real media
+
+		// Entrada de dados
+		escreva("Digite 10 números inteiros:\n")
+		para (i = 0; i < 10; i++)
+		{
+			escreva("Número ", i + 1, ": ")
+			leia(vetor[i])
+		}
+
+		// Mostra os elementos nos índices ímpares 
+		escreva("\nElementos nos índices ímpares: ")
+		para (i = 0; i < 10; i++)
+		{
+			se (i % 2 != 0)
+			{
+				escreva(vetor[i], " " )
+			}
+		}
+		// mostra os elementos pares
+		escreva("\n\nElementos pares: ")
+		para (i = 0; i < 10; i++)
+		{
+			se (vetor[i] % 2 == 0)
+			{
+				escreva(vetor[i], " ")
+			}
+		}
+
+		// Calcula a soma e a média dos elementos 
+		soma = 0
+		para (i = 0; i < 10; i++)
+		{
+			soma = soma + vetor[i]
+		}
+
+		media = soma / 10.0
+
+		// Saída final 
+		escreva("\n\nSoma: ", soma)
+		escreva("\nMédia: ", media)
+	}
+}
+/* $$$ Portugol Studio $$$ 
+ * 
+ * Esta seção do arquivo guarda informações do Portugol Studio.
+ * Você pode apagá-la se estiver utilizando outro editor.
+ * 
+ * @POSICAO-CURSOR = 759; 
+ * @PONTOS-DE-PARADA = ;
+ * @SIMBOLOS-INSPECIONADOS = ;
+ * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
+ * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
+ */
